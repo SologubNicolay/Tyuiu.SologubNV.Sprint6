@@ -6,7 +6,7 @@ namespace Tyuiu.SologubNV.Sprint6.Task3.V2.Lib
         public int[,] Calculate(int[,] matrix)
         {
             int r = matrix.GetUpperBound(0) + 1;
-            int c = matrix.GetUpperBound(1);
+            int c = matrix.GetUpperBound(1) +1;
             int co = 0;
             for (int i = 0; i< r; i++)
             {
