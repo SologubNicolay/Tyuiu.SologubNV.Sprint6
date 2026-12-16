@@ -8,9 +8,8 @@ namespace Tyuiu.SologubNV.Sprint6.Task1.V27.Lib
             double[] va;
             int len = (stopValue - startValue) + 1;
             va = new double[len];
-            double y;
             int c = 0;
-            for (int x = startValue; x < stopValue; x++)
+            for (int x = startValue; x <= stopValue; x++)
             {
                 if (2 * x - 2 == 0)
                 {
