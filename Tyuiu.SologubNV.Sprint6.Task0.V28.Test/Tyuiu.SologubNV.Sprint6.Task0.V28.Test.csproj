@@ -20,7 +20,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\Tyuiu.SologubNV.Sprint6.Task0.V27.Lib\Tyuiu.SologubNV.Sprint6.Task0.V28.Lib.csproj" />
+    <ProjectReference Include="..\Tyuiu.SologubNV.Sprint6.Task0.V28.Lib\Tyuiu.SologubNV.Sprint6.Task0.V28.Lib.csproj" />
   </ItemGroup>
 
   <ItemGroup>
