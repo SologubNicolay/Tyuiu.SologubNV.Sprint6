@@ -44,7 +44,7 @@ namespace Tyuiu.SologubNV.Sprint6.Task0.V28
                 double result = ds.Calculate(x);
 
                 // Вывод результата во второй TextBox (textBox2)
-                textBox2.Text = Math.Round(result, 3).ToString();
+                textBox2.Text = result.ToString();
             }
             catch (FormatException)
             {
