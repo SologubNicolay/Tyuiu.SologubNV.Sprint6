@@ -13,7 +13,7 @@ namespace Tyuiu.SologubNV.Sprint6.Task0.V28
             // Привязываем события к элементам из Designer.cs
             button2.Click += buttonRes_SNV_Click;          // Кнопка "Выполнить"
             button1.Click += buttonTextInfo_SNV_Click;     // Кнопка "?"
-            textBox1.KeyPress += textBoxInputX_SNV_KeyPress; // Ограничение ввода
+            textBox1.KeyPress += textBoxInputX_SNV_KeyPress; 
 
             // Заменяем текст-заглушку "пупупу" на условие задачи
             label1.Text = "Дано выражение F(x) = 6.1x^3 + 0.23x^2 + 1.04x,\n" +
